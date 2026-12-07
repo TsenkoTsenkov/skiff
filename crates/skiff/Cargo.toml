@@ -23,7 +23,7 @@ skiff-term = { path = "../skiff-term", optional = true }
 # main.rs falls back to on a machine where wgpu finds nothing to draw with.
 eframe = { version = "0.37", features = ["persistence", "glow"] }
 egui = "0.37"
-egui_extras = { version = "0.37", features = ["syntect"] }
+egui_extras = { version = "0.38", features = ["syntect"] }
 egui_material_icons = "0.9"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
