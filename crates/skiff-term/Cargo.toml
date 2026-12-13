@@ -16,4 +16,4 @@ unicode-width = "0.2"
 
 [dev-dependencies]
 egui = { version = "0.37", features = ["default_fonts"] }
-egui_kittest = { version = "0.37", features = ["wgpu", "snapshot"] }
+egui_kittest = { version = "0.38", features = ["wgpu", "snapshot"] }
