@@ -14,7 +14,7 @@
 # merged, the release takes about half an hour to be published; until then
 # this cask names a download that does not exist yet.
 cask "skiff" do
-  version "0.1.4"
+  version "0.1.5"
   sha256 :no_check
 
   url "https://github.com/TsenkoTsenkov/skiff/releases/download/v#{version}/Skiff-macos-universal.dmg"

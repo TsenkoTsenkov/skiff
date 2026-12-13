@@ -7,13 +7,13 @@
         "fixed hash: it is only known once the release workflow has built the files.",
         "The hash of every file is in the release's SHA256SUMS."
     ],
-    "version": "0.1.4",
+    "version": "0.1.5",
     "description": "Fast, native Kubernetes desktop client: every resource live, with logs, shells, metrics and alerts. No web view, no account, no telemetry.",
     "homepage": "https://tsenkotsenkov.github.io/skiff/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TsenkoTsenkov/skiff/releases/download/v0.1.4/Skiff-windows-x64.zip"
+            "url": "https://github.com/TsenkoTsenkov/skiff/releases/download/v0.1.5/Skiff-windows-x64.zip"
         }
     },
     "bin": "skiff.exe",

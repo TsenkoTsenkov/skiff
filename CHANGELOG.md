@@ -10,6 +10,17 @@ here.
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-13
+
+### Security
+
+- Updated `serde_json` to 1.0.157, which fixes three advisories in parsing
+  JSON (RUSTSEC-2026-0649, RUSTSEC-2026-0650, RUSTSEC-2026-0659). Skiff
+  parses JSON from the clusters and Prometheus servers it connects to.
+- Replaced dependency versions that their authors have yanked
+  (`pin-project-lite`, `serde`, `owned_ttf_parser`), and updated `http`
+  to 1.6.0.
+
 ## [0.1.4] - 2026-11-25
 
 ### Added
@@ -255,7 +266,8 @@ YAML editing, logs, the built-in shell, port forwarding, the command
 palette, vim-style keys with custom bindings, and in-app updates on
 macOS.
 
-[Unreleased]: https://github.com/TsenkoTsenkov/skiff/compare/v0.1.4...HEAD
+[Unreleased]: https://github.com/TsenkoTsenkov/skiff/compare/v0.1.5...HEAD
+[0.1.5]: https://github.com/TsenkoTsenkov/skiff/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/TsenkoTsenkov/skiff/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/TsenkoTsenkov/skiff/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/TsenkoTsenkov/skiff/compare/v0.1.1...v0.1.2
