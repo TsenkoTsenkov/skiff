@@ -10,6 +10,11 @@ updates:
     open-pull-requests-limit: 5
     commit-message:
       prefix: deps
+    ignore:
+      # k8s-openapi (through kube) uses jiff 0.2 and skiff hands jiff
+      # timestamps to its types, so jiff moves when k8s-openapi does.
+      - dependency-name: jiff
+        update-types: ["version-update:semver-major"]
     groups:
       # The UI stack is released together and only works together.
       egui:
