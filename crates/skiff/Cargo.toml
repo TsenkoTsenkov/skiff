@@ -21,7 +21,7 @@ skiff-core = { path = "../skiff-core" }
 skiff-term = { path = "../skiff-term", optional = true }
 # Both renderers are compiled in: wgpu is the default, glow (OpenGL) is what
 # main.rs falls back to on a machine where wgpu finds nothing to draw with.
-eframe = { version = "0.37", features = ["persistence", "glow"] }
+eframe = { version = "0.38", features = ["persistence", "glow"] }
 egui = "0.37"
 egui_extras = { version = "0.37", features = ["syntect"] }
 egui_material_icons = "0.9"
